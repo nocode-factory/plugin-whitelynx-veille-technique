@@ -64,7 +64,8 @@ Peu à signaler : un e-mail court qui le dit. Ne pas remplir.
 
 En français, vouvoiement, phrases courtes, sans jargon : un terme technique
 s'explique en quelques mots. 350 mots au plus, sans l'objet ni la signature ; trop
-long : retirer la dernière priorité, jamais un chiffre ni une rubrique. Pas de règle interne (`RG-…`), pas
+long : raccourcir les phrases, puis retirer la priorité la moins importante selon
+l'ordre ci-dessus. Une erreur technique tient en deux lignes et reste dans l'e-mail. Pas de règle interne (`RG-…`), pas
 de nom de document, pas de mention du programme ni de l'IA qui rédige. Ton factuel :
 ni alarmiste, ni promesse de résultat.
 
@@ -97,6 +98,17 @@ Structure, sans rubrique vide :
 
 Remplacer le prénom du consultant s'il est donné dans la demande. Garder
 « [prénom] » pour le client, sauf s'il est donné.
+
+## Relire avant de livrer
+
+Relire l'e-mail phrase par phrase face au document et corriger avant de poster : un
+message posté ne se rattrape pas.
+
+- Chaque chiffre est dans le document, avec le même sens.
+- Aucun classement de la marque face aux concurrents (« derrière », « devant ») : le
+  document donne les concurrents les plus cités, pas leur score.
+- Un total général n'est pas placé dans un paragraphe sur un seul thème.
+- La note interne ne signale jamais une faute de l'e-mail : la corriger dans l'e-mail.
 
 ## Livrer
 
