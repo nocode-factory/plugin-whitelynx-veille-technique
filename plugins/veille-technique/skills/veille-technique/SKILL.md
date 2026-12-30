@@ -51,7 +51,7 @@ L'activité du client se déduit des thèmes suivis dans les IA. Ordre d'importa
 
 - un mot-clé en baisse « instable » : position qui change d'un relevé à l'autre, ou
   chute trop récente pour être sûre ;
-- une page peu cliquée d'accueil, de connexion ou d'aide : souvent vue par des gens
+- une page peu cliquée d'accueil, de tarifs, de connexion ou d'aide : souvent vue par des gens
   qui cherchent la marque, ce que le document ne permet pas de vérifier ;
 - une recherche sans rapport avec l'activité du client, ou qui vise une autre marque.
 
@@ -63,7 +63,8 @@ Peu à signaler : un e-mail court qui le dit. Ne pas remplir.
 ## Rédiger
 
 En français, vouvoiement, phrases courtes, sans jargon : un terme technique
-s'explique en quelques mots. 350 mots au plus, sans l'objet ni la signature. Pas de règle interne (`RG-…`), pas
+s'explique en quelques mots. 350 mots au plus, sans l'objet ni la signature ; trop
+long : retirer la dernière priorité, jamais un chiffre ni une rubrique. Pas de règle interne (`RG-…`), pas
 de nom de document, pas de mention du programme ni de l'IA qui rédige. Ton factuel :
 ni alarmiste, ni promesse de résultat.
 
@@ -82,7 +83,8 @@ Structure, sans rubrique vide :
     _Action : ce qu'il faut faire._
 
     **Idées de contenu**
-    - 5 au plus, questions posées aux IA et recherches Google mélangées
+    - 5 au plus, questions posées aux IA et recherches Google mélangées, écrites comme
+      de vraies questions
 
     **Sites où obtenir une mention ou un lien**
     5 au plus, en une phrase : les IA s'en servent dans des réponses sans la marque.
@@ -106,7 +108,8 @@ Canal Slack indiqué dans la demande ou la tâche :
    ce qui a été écarté et pourquoi ; ce qui est à vérifier avant l'envoi, dont les
    sorties du top 100 si leur total dépasse 5, car un problème de relevé est possible (elles
    restent dans l'e-mail) ; les actions sont
-   des propositions à relire ; lien du Google Sheet, donné en tête du résumé.
+   des propositions à relire ; lien du Google Sheet, donné en tête du résumé,
+   sans les « \ » que le connecteur ajoute.
 
 Jamais dans un canal partagé avec le client. Sans canal : afficher l'e-mail puis la
 note dans la conversation. Ne jamais envoyer d'e-mail.
