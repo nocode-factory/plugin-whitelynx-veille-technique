@@ -96,7 +96,7 @@ Structure, sans rubrique vide :
 
     **Sites où obtenir une mention ou un lien**
     5 au plus, en une phrase : les IA s'en servent dans des réponses sans la marque.
-    Laisser de côté les sites publics et les banques, peu accessibles.
+    D'abord les médias, blogs et comparateurs que le client peut contacter.
 
     **À noter** : un fait marquant sur les plateformes, s'il y en a un.
 
