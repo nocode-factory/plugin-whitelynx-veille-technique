@@ -1,0 +1,11 @@
+{
+  "name": "plugin-whitelynx-veille-technique",
+  "owner": { "name": "NoCode Factory" },
+  "plugins": [
+    {
+      "name": "veille-technique",
+      "source": "./plugins/veille-technique",
+      "description": "Rédige l'e-mail de veille technique SEO d'un client à partir de son Google Sheet et le livre dans Slack, prêt à copier."
+    }
+  ]
+}
