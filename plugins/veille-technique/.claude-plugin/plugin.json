@@ -1,6 +1,6 @@
 {
   "name": "veille-technique",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rédige l'e-mail de veille technique SEO d'un client à partir du résumé de sa veille et le livre dans Slack, prêt à copier.",
   "author": { "name": "NoCode Factory" }
 }
